@@ -2,6 +2,9 @@
 
 Captured from the local Minikube deployment on 2026-12-18. No credentials are included.
 
+- Published branch: `Akash030807/SSED-ESE-Set-A` (`codex/akash-gupta-set-a-complete`).
+- Pull request: https://github.com/atindeRR/SSED-ESE-Set-A/pull/61.
+
 ## Deployment
 
 - Cluster: `minikube` using Docker driver.

@@ -17,6 +17,8 @@ Full stack bookstore for the ESE deployment and monitoring assignment. It contai
 - Docker Hub account: [akashkr03](https://hub.docker.com/u/akashkr03)
 - Backend image: [akashkr03/bookstore-api](https://hub.docker.com/r/akashkr03/bookstore-api)
 - Frontend image: [akashkr03/bookstore-frontend](https://hub.docker.com/r/akashkr03/bookstore-frontend)
+- GitHub fork: [Akash030807/SSED-ESE-Set-A](https://github.com/Akash030807/SSED-ESE-Set-A)
+- Pull request: [#61 to the instructor repository](https://github.com/atindeRR/SSED-ESE-Set-A/pull/61)
 
 ## Local run with Docker Compose
 
