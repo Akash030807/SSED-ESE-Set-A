@@ -87,7 +87,7 @@ The Grafana ConfigMap commands are intentionally separate because Kubernetes Con
 
 For local access without Ingress, use `minikube service -n bookstore frontend --url` (NodePort 30081), or run `kubectl port-forward -n bookstore svc/frontend 8080:80` and open http://localhost:8080. Grafana is at `http://<node-ip>:30300` (default username `admin`; password is `GRAFANA_PASSWORD` from the Secret). Prometheus can be opened with `kubectl port-forward -n bookstore svc/prometheus 9090:9090` at http://localhost:9090.
 
-During the current local demo, port-forwards are open at http://127.0.0.1:18080 (app), http://127.0.0.1:19090 (Prometheus), and http://127.0.0.1:13001 (Grafana). These are session ports; rerun the port-forward commands above if they are no longer active. To retrieve the generated local Grafana password, run `kubectl get secret bookstore-db-secret -n bookstore -o jsonpath='{.data.GRAFANA_PASSWORD}' | base64 -d`.
+During the current local demo, port-forwards are open at http://127.0.0.1:18081 (app), http://127.0.0.1:19090 (Prometheus), and http://127.0.0.1:13004 (Grafana). These are session ports; rerun the port-forward commands above if they are no longer active. To retrieve the generated local Grafana password, run `kubectl get secret bookstore-db-secret -n bookstore -o jsonpath='{.data.GRAFANA_PASSWORD}' | base64 -d`.
 
 The PostgreSQL claim requests 2 GiB. If the cluster has no default StorageClass, configure one or provision a matching PersistentVolume before applying the claim. Ingress uses the `nginx` class. HPA needs metrics-server. The Prometheus backend scrape uses Kubernetes pod discovery scoped to `bookstore`; the provided Role grants only pod read access in that namespace.
 
